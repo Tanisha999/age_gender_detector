@@ -1,0 +1,153 @@
+/* ---------- Page ---------- */
+[data-testid="stHeader"] {
+  background: transparent;
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 1120px;
+  padding-top: 0;
+  padding-bottom: 3rem;
+}
+
+/* ---------- Header band ---------- */
+/* the shadow + clip-path stretch it to the full window width */
+.hero {
+  background: #10322C;
+  color: #fff;
+  padding: 3.6rem 0 6.5rem;
+  margin-bottom: -5.5rem;
+  box-shadow: 0 0 0 100vmax #10322C;
+  clip-path: inset(0 -100vmax);
+  text-align: center;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.03em;
+  margin: 0;
+  padding: 0;
+}
+
+.hero p {
+  text-wrap: balance;
+  color: #C5D6D0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 1rem auto 0;
+  max-width: 34rem;
+}
+
+/* ---------- Upload panel and photo ---------- */
+.st-key-panel {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(16,50,44,.14);
+  position: relative;
+  z-index: 1;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+  background: #F3F7F5;
+  border: 2px dashed #9DB5AD;
+  border-radius: 12px;
+  padding: 1.6rem;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+  border-color: #10322C;
+}
+
+[data-testid="stImage"] img {
+  border-radius: 14px;
+}
+
+/* ---------- Result cards ---------- */
+.card {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  background: #fff;
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: .9rem;
+  box-shadow: 0 2px 10px rgba(16,50,44,.08);
+  color: #10322C;
+}
+
+.card img {
+  width: 116px;
+  height: 116px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: none;
+}
+
+.card .body {
+  flex: 1;
+  min-width: 0;
+}
+
+.card .top {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  flex-wrap: wrap;
+}
+
+.card .age {
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+
+.card .gender-row {
+  margin-top: .5rem;
+}
+
+.card .gender {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.card .note {
+  font-size: .88rem;
+  color: #55706A;
+}
+
+.bar {
+  height: 8px;
+  border-radius: 4px;
+  background: #DDE7E3;
+  overflow: hidden;
+  margin: .6rem 0 .3rem;
+}
+
+.bar div {
+  height: 100%;
+  background: #F2B632;
+}
+
+/* ---------- Photo tips on the first screen ---------- */
+.tips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 1rem .3rem;
+  color: #10322C;
+}
+
+.tips b {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: .25rem;
+}
+
+.tips span {
+  color: #55706A;
+  line-height: 1.5;
+}

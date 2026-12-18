@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dataset (download separately, see README)
+UTKFace/
+
+# Files the notebook recreates
+*.npy
+best_heads.h5
+
+# Local settings and secrets
+.env
+.streamlit/secrets.toml
+.vscode/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store

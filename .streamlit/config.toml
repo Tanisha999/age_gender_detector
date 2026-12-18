@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#10322C"
+backgroundColor = "#E9F0ED"
+secondaryBackgroundColor = "#F3F7F5"
+textColor = "#10322C"
+font = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&display=swap"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
